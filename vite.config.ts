@@ -28,6 +28,8 @@ export default defineConfig((config) => {
       'process.cwd': '() => "/"',
     },
     server: {
+      // Domaine public sur le serveur Coolify (vaut aussi pour `vite preview`).
+      allowedHosts: ['boltdiy.tematiq.dev'],
       // Worker scripts need the same embedder policy as the app document.
       headers: { 'Cross-Origin-Embedder-Policy': 'credentialless' },
       // Warm up frequently used dependencies
